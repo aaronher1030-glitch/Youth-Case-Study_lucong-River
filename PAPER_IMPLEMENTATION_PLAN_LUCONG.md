@@ -1,9 +1,11 @@
 # Lucong River Case Study — Step-by-Step Paper Implementation Plan
 
-**Working paper title:** *Eighty Times the Limit: A Shed-Level Manure Service and Load-Balance Model for the Lucong River, Concepcion, Tarlac*  
+**Working paper title:** *Eighty Times the Limit: A One-Kilometre Protocol for Diagnosing and Reducing Fecal Loading in Philippine Rivers*  
+**Title status:** working title only — **always a placeholder** until the final submission is frozen. Do not treat it as fixed.  
 **Competition scope:** One **1-km reach**, a **12-month proof-of-concept pilot**, and a total cost of **no more than Php 10 million**.  
-**Focus rule:** At least **70%** of spending must support one focus stream. The current shed-service design assigns **100% to Stream 2: commercial/industrial pollution**, specifically commercial piggery waste.  
-**Current direction:** Diagnose fecal loading, test whether piggery manure is the dominant controllable source, and propose a sealed-sump → collection → manifest → digestion → compost service.  
+**Focus rule:** At least **70%** of spending must support one focus stream. The current design assigns **100% to Stream 2: commercial/industrial pollution**, through a contained-collection service whose target stream is set by the Month-1 diagnosis. Commercial piggery waste is the **leading candidate**, not the premise.  
+**Current direction:** Diagnose which controllable source carries the station load, then test a contained-collection service (septage-style, RA 9275 sec. 8) on the leading candidate. The paper claims **reduction, not compliance**: the model shows 85% capture of a source carrying the entire load still leaves 2,400 MPN/100 mL, 12× the limit. The old 8,000 target is retired as a headline and survives only as one cell in the threshold table.  
+**Status note (29 Nov 2026):** v2 draft pass 2 in `docs/drafts/2026-11-29-paper-v2-draft.md`; decision basis in `docs/DECISION_REGISTER_LUCONG.md`; threshold model in `sim/source_share_curve.py`; kit compliance and mandate alignment in `docs/PROPOSAL_CONSTRAINTS.md`. **Blockers: the AI declaration email was never sent, and nothing is registered.** Send `docs/submission/2026-11-29-organizer-email-SEND-NOW.md` today.  
 **Phase I reminder shown in the meeting:** December 5, 2026, 11:59 PM PHT; Case Study Paper, PDF, and Digital Poster (JPG/PNG). Confirm the current official deadline, email, and file rules before submission.
 
 ## Source documents this plan builds on

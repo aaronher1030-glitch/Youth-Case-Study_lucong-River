@@ -1,0 +1,5 @@
+target_mpn,cut_pct,s_needed_c50,feasible_c50,s_needed_c70,feasible_c70,s_needed_c85,feasible_c85,s_needed_c95,feasible_c95
+8000,50.0,1.0,True,0.71,True,0.59,True,0.53,True
+4000,75.0,1.5,False,1.07,False,0.88,True,0.79,True
+2000,87.5,1.75,False,1.25,False,1.03,False,0.92,True
+200,98.8,1.98,False,1.41,False,1.16,False,1.04,False

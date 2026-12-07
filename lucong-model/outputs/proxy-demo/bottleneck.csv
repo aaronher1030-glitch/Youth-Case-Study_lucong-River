@@ -1,0 +1,7 @@
+option,stage,formula,achieved_pp,ceiling_pp,headroom_pp,utilisation,binding_constraint,annual_cost_php,CE_php_yr_pp,relief_pp_per_php_m
+permit_only,Source,s_piggery × compliance_uplift,13.7500,55.0000,41.2500,0.2500,compliance uplift (25.0%),60000.00,4363.64,229.17
+digester,Source,s_piggery × (1 − 10^−LR),54.4500,55.0000,0.5500,0.9900,piggery share (55.0%),314372.13,5773.59,173.20
+wetland,Outlet,s_outlet × wetland_removal,22.5000,45.0000,22.5000,0.5000,wetland removal (50.0%),534989.07,23777.29,42.06
+uv_outlet,Outlet,s_outlet × f × R,44.9725,45.0000,0.0275,0.9994,outlet share (45.0%),1468324.28,32649.36,30.63
+uv_pretreat,Outlet,s_outlet × f × R (after TSS relief),44.9838,45.0000,0.0162,0.9996,outlet share (45.0%),1622145.59,36060.63,27.73
+do_nothing,—,none,0.0000,0.0000,0.0000,0.0000,none (no treatment),0.00,,

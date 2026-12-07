@@ -1,0 +1,6 @@
+# Discount-rate sensitivity: 3% (social rate lower bound scenario).
+inputs:
+  sdr:
+    value: 0.03
+    status: quoted
+    source: "NEDA ICC sensitivity rate applied as a scenario override."

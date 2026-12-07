@@ -1,0 +1,465 @@
+{
+  "run_id": "illustrative-demo",
+  "generated_at": "2026-12-01T18:50:49",
+  "illustrative": true,
+  "seed": 2026,
+  "n_draws": 10000,
+  "config_hash": "53f663993f4d9ad12e946fb0c4f8350f691f160a2e5dd7ee7284f69e5c90b84a",
+  "config_sources": [
+    "C:\\Users\\Ma Christine\\Downloads\\Youth Case Study - UP RESEARCH FAIR\\lucong-model\\config\\base.yaml",
+    "config\\scenarios\\illustrative.yaml"
+  ],
+  "sdr": 0.1,
+  "horizon_years": 1.0,
+  "python": "3.13.6",
+  "packages": {
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "PyYAML": "6.0.3",
+    "matplotlib": "3.11.2"
+  },
+  "decision": {
+    "file": "C:\\Users\\Ma Christine\\Downloads\\Youth Case Study - UP RESEARCH FAIR\\lucong-model\\config\\decision.yaml",
+    "locked": false,
+    "outcome": null,
+    "error": "decision rule is not locked (config/decision.yaml locked: false); finish decision D10 and set locked: true before evaluating it"
+  },
+  "input_statuses": {
+    "c0_fc": {
+      "status": "verified",
+      "unit": "MPN/100 mL",
+      "source": "EMB Region III RSOBER 2022, Santiago Bridge row (station, quarter and sample count still to be attached)",
+      "has_value": true
+    },
+    "limit_river_fc": {
+      "status": "quoted",
+      "unit": "MPN/100 mL",
+      "source": "DAO 2016-08, Class C (classification still to be confirmed)",
+      "has_value": true
+    },
+    "limit_outlet_fc": {
+      "status": "quoted",
+      "unit": "MPN/100 mL",
+      "source": "DAO 2016-08 effluent limit (secondary source; confirm text; decision D11)",
+      "has_value": true
+    },
+    "s_outlet": {
+      "status": "assumed",
+      "unit": "fraction",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an MST measurement.",
+      "has_value": true
+    },
+    "q_outlet": {
+      "status": "assumed",
+      "unit": "m3/day",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a weir measurement.",
+      "has_value": true
+    },
+    "q_station": {
+      "status": "assumed",
+      "unit": "m3/day",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a station measurement.",
+      "has_value": true
+    },
+    "uvt": {
+      "status": "assumed",
+      "unit": "fraction",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a laboratory result.",
+      "has_value": true
+    },
+    "tss": {
+      "status": "assumed",
+      "unit": "mg/L",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a laboratory result.",
+      "has_value": true
+    },
+    "s_piggery": {
+      "status": "assumed",
+      "unit": "fraction",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a source-apportionment result.",
+      "has_value": true
+    },
+    "compliance_uplift": {
+      "status": "assumed",
+      "unit": "fraction",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; no ordinance or compliance evidence.",
+      "has_value": true
+    },
+    "uv_dose": {
+      "status": "assumed",
+      "unit": "mJ/cm2",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a quoted rated dose.",
+      "has_value": true
+    },
+    "uv_dose_points": {
+      "status": "assumed",
+      "unit": "mJ/cm2, log10",
+      "source": "ILLUSTRATIVE PLACEHOLDER bench curve for pipeline testing; not a laboratory result.",
+      "has_value": true
+    },
+    "uv_capacity_m3d": {
+      "status": "assumed",
+      "unit": "m3/day",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a supplier rating.",
+      "has_value": true
+    },
+    "uv_tss_max": {
+      "status": "literature",
+      "unit": "mg/L",
+      "source": "NYSERDA UV design basis",
+      "has_value": true
+    },
+    "uvt_min": {
+      "status": "literature",
+      "unit": "fraction",
+      "source": "NYSERDA UV design basis",
+      "has_value": true
+    },
+    "uvt_ref": {
+      "status": "literature",
+      "unit": "fraction",
+      "source": "Reference transmittance for the rated UV dose (NYSERDA design basis)",
+      "has_value": true
+    },
+    "uvt_exponent": {
+      "status": "assumed",
+      "unit": "dimensionless",
+      "source": "Model constant: delivered dose scales linearly with UVT (to be confirmed in DECISIONS.md)",
+      "has_value": true
+    },
+    "tss_ref": {
+      "status": "assumed",
+      "unit": "mg/L",
+      "source": "Model constant: reference TSS for the rated UV dose",
+      "has_value": true
+    },
+    "tss_beta": {
+      "status": "assumed",
+      "unit": "per mg/L",
+      "source": "Model constant: exponential TSS attenuation of delivered dose",
+      "has_value": true
+    },
+    "pretreat_tss_out": {
+      "status": "assumed",
+      "unit": "mg/L",
+      "source": "Design target for screening/settling ahead of UV (not yet verified)",
+      "has_value": true
+    },
+    "digester_log_reduction": {
+      "status": "literature",
+      "unit": "log10",
+      "source": "Farm-scale covered anaerobic digester literature range 1-3 log10 (source list to be attached)",
+      "has_value": true
+    },
+    "wetland_removal": {
+      "status": "literature",
+      "unit": "fraction",
+      "source": "Constructed-wetland review range 0.2-0.8 (source list to be attached)",
+      "has_value": true
+    },
+    "contingency": {
+      "status": "assumed",
+      "unit": "fraction",
+      "source": "Budget line uses 8%; to be checked against DBM overrun rules",
+      "has_value": true
+    },
+    "budget_total": {
+      "status": "verified",
+      "unit": "PHP",
+      "source": "Competition kit: 12-month cash cap",
+      "has_value": true
+    },
+    "capex_uv_reactor": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_lamps_first_set": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_pretreatment": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_shutoff_valve": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_telemetry_sensors": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_installation": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_civil_works": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_digester": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "capex_wetland": {
+      "status": "assumed",
+      "unit": "PHP",
+      "source": "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote.",
+      "has_value": true
+    },
+    "opex_lamp_replacement": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a supplier schedule.",
+      "has_value": true
+    },
+    "opex_cleaning_labour": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a labour quotation.",
+      "has_value": true
+    },
+    "opex_power": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a kWh x tariff calculation.",
+      "has_value": true
+    },
+    "opex_telemetry_subscription": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a subscription quote.",
+      "has_value": true
+    },
+    "opex_lab_tests": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a laboratory price list.",
+      "has_value": true
+    },
+    "opex_monitoring_labour": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a labour estimate.",
+      "has_value": true
+    },
+    "opex_pretreatment": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an operating estimate.",
+      "has_value": true
+    },
+    "opex_permit_admin": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an administrative estimate.",
+      "has_value": true
+    },
+    "opex_digester": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an operating estimate.",
+      "has_value": true
+    },
+    "opex_wetland": {
+      "status": "assumed",
+      "unit": "PHP/year",
+      "source": "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an operating estimate.",
+      "has_value": true
+    },
+    "life_uv_reactor": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_lamps": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_pretreatment": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_shutoff_valve": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_telemetry": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_installation": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_civil_works": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_digester": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "life_wetland": {
+      "status": "assumed",
+      "unit": "years",
+      "source": "Supplier confirmation required",
+      "has_value": true
+    },
+    "sdr": {
+      "status": "quoted",
+      "unit": "fraction",
+      "source": "NEDA ICC social discount rate, 10% (updated from 15% in 2016); confirm still current",
+      "has_value": true
+    },
+    "horizon_years": {
+      "status": "verified",
+      "unit": "years",
+      "source": "12-month pilot operating period",
+      "has_value": true
+    }
+  },
+  "units": {
+    "c0_fc": "MPN/100 mL",
+    "limit_river_fc": "MPN/100 mL",
+    "limit_outlet_fc": "MPN/100 mL",
+    "s_outlet": "fraction",
+    "q_outlet": "m3/day",
+    "q_station": "m3/day",
+    "uvt": "fraction",
+    "tss": "mg/L",
+    "s_piggery": "fraction",
+    "compliance_uplift": "fraction",
+    "uv_dose": "mJ/cm2",
+    "uv_dose_points": "mJ/cm2, log10",
+    "uv_capacity_m3d": "m3/day",
+    "uv_tss_max": "mg/L",
+    "uvt_min": "fraction",
+    "uvt_ref": "fraction",
+    "uvt_exponent": "dimensionless",
+    "tss_ref": "mg/L",
+    "tss_beta": "per mg/L",
+    "pretreat_tss_out": "mg/L",
+    "digester_log_reduction": "log10",
+    "wetland_removal": "fraction",
+    "contingency": "fraction",
+    "budget_total": "PHP",
+    "capex_uv_reactor": "PHP",
+    "capex_lamps_first_set": "PHP",
+    "capex_pretreatment": "PHP",
+    "capex_shutoff_valve": "PHP",
+    "capex_telemetry_sensors": "PHP",
+    "capex_installation": "PHP",
+    "capex_civil_works": "PHP",
+    "capex_digester": "PHP",
+    "capex_wetland": "PHP",
+    "opex_lamp_replacement": "PHP/year",
+    "opex_cleaning_labour": "PHP/year",
+    "opex_power": "PHP/year",
+    "opex_telemetry_subscription": "PHP/year",
+    "opex_lab_tests": "PHP/year",
+    "opex_monitoring_labour": "PHP/year",
+    "opex_pretreatment": "PHP/year",
+    "opex_permit_admin": "PHP/year",
+    "opex_digester": "PHP/year",
+    "opex_wetland": "PHP/year",
+    "life_uv_reactor": "years",
+    "life_lamps": "years",
+    "life_pretreatment": "years",
+    "life_shutoff_valve": "years",
+    "life_telemetry": "years",
+    "life_installation": "years",
+    "life_civil_works": "years",
+    "life_digester": "years",
+    "life_wetland": "years",
+    "sdr": "fraction",
+    "horizon_years": "years"
+  },
+  "blocking_inputs": [
+    "s_outlet",
+    "q_outlet",
+    "q_station",
+    "uvt",
+    "tss",
+    "s_piggery",
+    "compliance_uplift",
+    "uv_dose",
+    "uv_dose_points",
+    "uv_capacity_m3d",
+    "uvt_exponent",
+    "tss_ref",
+    "tss_beta",
+    "pretreat_tss_out",
+    "contingency",
+    "capex_uv_reactor",
+    "capex_lamps_first_set",
+    "capex_pretreatment",
+    "capex_shutoff_valve",
+    "capex_telemetry_sensors",
+    "capex_installation",
+    "capex_civil_works",
+    "capex_digester",
+    "capex_wetland",
+    "opex_lamp_replacement",
+    "opex_cleaning_labour",
+    "opex_power",
+    "opex_telemetry_subscription",
+    "opex_lab_tests",
+    "opex_monitoring_labour",
+    "opex_pretreatment",
+    "opex_permit_admin",
+    "opex_digester",
+    "opex_wetland",
+    "life_uv_reactor",
+    "life_lamps",
+    "life_pretreatment",
+    "life_shutoff_valve",
+    "life_telemetry",
+    "life_installation",
+    "life_civil_works",
+    "life_digester",
+    "life_wetland"
+  ],
+  "outputs": [
+    "montecarlo.csv",
+    "montecarlo_draws.csv",
+    "options.csv",
+    "ranking_by_sdr.csv",
+    "ranking_by_sdr.png",
+    "run.json",
+    "sensitivity.csv",
+    "summary.md",
+    "tornado.png"
+  ]
+}

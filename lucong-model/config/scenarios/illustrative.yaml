@@ -1,0 +1,188 @@
+# Illustrative scenario — LAYOUT AND PIPELINE TESTING ONLY.
+#
+# Every value below is a placeholder, not a measurement, quote, or literature
+# value. It exists so the full pipeline can be exercised before Month 1 data
+# arrive. Every table and figure produced with this scenario is labelled
+# ILLUSTRATIVE. Never cite these numbers in the paper.
+
+run:
+  illustrative: true
+
+inputs:
+  s_outlet:
+    value: 0.45
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an MST measurement."
+    dist: {min: 0.30, mode: 0.45, max: 0.60}
+
+  q_outlet:
+    value: 800
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a weir measurement."
+    dist: {min: 600, mode: 800, max: 1100}
+
+  q_station:
+    value: 12000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a station measurement."
+    dist: {min: 9000, mode: 12000, max: 16000}
+
+  uvt:
+    value: 0.68
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a laboratory result."
+    dist: {min: 0.55, mode: 0.68, max: 0.78}
+
+  tss:
+    value: 18
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a laboratory result."
+    dist: {min: 10, mode: 18, max: 28}
+
+  s_piggery:
+    value: 0.55
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a source-apportionment result."
+    dist: {min: 0.40, mode: 0.55, max: 0.70}
+
+  compliance_uplift:
+    value: 0.25
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; no ordinance or compliance evidence."
+    dist: {min: 0.10, mode: 0.25, max: 0.40}
+
+  uv_dose:
+    value: 40
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a quoted rated dose."
+    dist: {min: 30, mode: 40, max: 50}
+
+  uv_dose_points:
+    value:
+      - [5, 0.8]
+      - [10, 1.5]
+      - [20, 2.6]
+      - [30, 3.2]
+      - [40, 3.6]
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER bench curve for pipeline testing; not a laboratory result."
+
+  uv_capacity_m3d:
+    value: 1000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a supplier rating."
+    dist: {min: 900, mode: 1000, max: 1200}
+
+  capex_uv_reactor:
+    value: 1850000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [1700000, 1850000, 2050000]
+
+  capex_lamps_first_set:
+    value: 180000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [160000, 180000, 210000]
+
+  capex_pretreatment:
+    value: 420000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [380000, 420000, 480000]
+
+  capex_shutoff_valve:
+    value: 95000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [85000, 95000, 110000]
+
+  capex_telemetry_sensors:
+    value: 140000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [120000, 140000, 165000]
+
+  capex_installation:
+    value: 350000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [300000, 350000, 420000]
+
+  capex_civil_works:
+    value: 600000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [520000, 600000, 700000]
+
+  capex_digester:
+    value: 2800000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [2500000, 2800000, 3200000]
+
+  capex_wetland:
+    value: 1200000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER quote band for pipeline testing; not a supplier quote."
+    quotes: [1000000, 1200000, 1500000]
+
+  opex_lamp_replacement:
+    value: 120000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a supplier schedule."
+    dist: {min: 96000, mode: 120000, max: 144000}
+
+  opex_cleaning_labour:
+    value: 90000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a labour quotation."
+    dist: {min: 72000, mode: 90000, max: 108000}
+
+  opex_power:
+    value: 210000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a kWh x tariff calculation."
+    dist: {min: 168000, mode: 210000, max: 252000}
+
+  opex_telemetry_subscription:
+    value: 36000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a subscription quote."
+    dist: {min: 28800, mode: 36000, max: 43200}
+
+  opex_lab_tests:
+    value: 120000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a laboratory price list."
+    dist: {min: 96000, mode: 120000, max: 144000}
+
+  opex_monitoring_labour:
+    value: 150000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not a labour estimate."
+    dist: {min: 120000, mode: 150000, max: 180000}
+
+  opex_pretreatment:
+    value: 80000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an operating estimate."
+    dist: {min: 64000, mode: 80000, max: 96000}
+
+  opex_permit_admin:
+    value: 60000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an administrative estimate."
+    dist: {min: 48000, mode: 60000, max: 72000}
+
+  opex_digester:
+    value: 420000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an operating estimate."
+    dist: {min: 336000, mode: 420000, max: 504000}
+
+  opex_wetland:
+    value: 180000
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER for pipeline testing; not an operating estimate."
+    dist: {min: 144000, mode: 180000, max: 216000}

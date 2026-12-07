@@ -1,0 +1,369 @@
+# Lucong River cost-effectiveness model — base input register.
+#
+# Every entry carries: value, unit, source, status.
+# Allowed statuses: verified, quoted, measured, literature, assumed, pending.
+#
+# A pending input has value: null by design. Never fill it here just to make a
+# run pass. A base run refuses to run while any input is pending or assumed.
+# Use config/scenarios/illustrative.yaml for explicitly labelled illustrative runs.
+
+run:
+  seed: 2026
+  n_draws: 10000
+  illustrative: false
+  output_root: outputs
+  sdr_grid: [0.03, 0.07, 0.10, 0.15]
+
+montecarlo:
+  uv_lr_factor:
+    min: 0.8
+    mode: 1.0
+    max: 1.2
+  uv_tau_factor:
+    min: 0.8
+    mode: 1.0
+    max: 1.2
+
+inputs:
+  # --- 4.1 Standards and baseline -------------------------------------------
+  c0_fc:
+    value: 16000
+    unit: MPN/100 mL
+    source: "EMB Region III RSOBER 2022, Santiago Bridge row (station, quarter and sample count still to be attached)"
+    status: verified
+
+  limit_river_fc:
+    value: 200
+    unit: MPN/100 mL
+    source: "DAO 2016-08, Class C (classification still to be confirmed)"
+    status: quoted
+
+  limit_outlet_fc:
+    value: 400
+    unit: MPN/100 mL
+    source: "DAO 2016-08 effluent limit (secondary source; confirm text; decision D11)"
+    status: quoted
+
+  # --- 4.2 Source and hydrology (Month 1 measurements) ----------------------
+  s_outlet:
+    value: null
+    unit: fraction
+    source: "MST plus paired above/below sampling at the candidate outlet (not yet measured)"
+    status: pending
+
+  q_outlet:
+    value: null
+    unit: m3/day
+    source: "Outlet weir and bucket measurements, dry and wet season (not yet measured)"
+    status: pending
+
+  q_station:
+    value: null
+    unit: m3/day
+    source: "Station flow, dry and wet season (not yet measured); used to derive s_outlet"
+    status: pending
+
+  uvt:
+    value: null
+    unit: fraction
+    source: "Outlet UV transmittance, laboratory (not yet measured)"
+    status: pending
+
+  tss:
+    value: null
+    unit: mg/L
+    source: "Outlet total suspended solids, laboratory (not yet measured)"
+    status: pending
+
+  s_piggery:
+    value: null
+    unit: fraction
+    source: "Piggery share of station fecal load from source apportionment (not yet measured)"
+    status: pending
+
+  compliance_uplift:
+    value: null
+    unit: fraction
+    source: "Operator compliance uplift under the permit route (no ordinance or compliance evidence yet; decision D12)"
+    status: pending
+
+  # --- 4.3 Treatment performance -------------------------------------------
+  uv_dose:
+    value: null
+    unit: mJ/cm2
+    source: "Rated dose of the quoted UV reactor at design flow (no quote yet)"
+    status: pending
+
+  uv_dose_points:
+    value: null
+    unit: "mJ/cm2, log10"
+    source: "UV bench-test dose-response pairs (not yet measured)"
+    status: pending
+
+  uv_capacity_m3d:
+    value: null
+    unit: m3/day
+    source: "Rated capacity from the UV reactor quote (no quote yet)"
+    status: pending
+
+  uv_tss_max:
+    value: 20
+    unit: mg/L
+    source: "NYSERDA UV design basis"
+    status: literature
+
+  uvt_min:
+    value: 0.60
+    unit: fraction
+    source: "NYSERDA UV design basis"
+    status: literature
+
+  uvt_ref:
+    value: 0.60
+    unit: fraction
+    source: "Reference transmittance for the rated UV dose (NYSERDA design basis)"
+    status: literature
+
+  uvt_exponent:
+    value: 1.0
+    unit: dimensionless
+    source: "Model constant: delivered dose scales linearly with UVT (to be confirmed in DECISIONS.md)"
+    status: assumed
+
+  tss_ref:
+    value: 10
+    unit: mg/L
+    source: "Model constant: reference TSS for the rated UV dose"
+    status: assumed
+
+  tss_beta:
+    value: 0.05
+    unit: per mg/L
+    source: "Model constant: exponential TSS attenuation of delivered dose"
+    status: assumed
+
+  pretreat_tss_out:
+    value: 15
+    unit: mg/L
+    source: "Design target for screening/settling ahead of UV (not yet verified)"
+    status: assumed
+
+  digester_log_reduction:
+    value: 2
+    unit: log10
+    source: "Farm-scale covered anaerobic digester literature range 1-3 log10 (source list to be attached)"
+    status: literature
+    dist: {min: 1, mode: 2, max: 3}
+
+  wetland_removal:
+    value: 0.5
+    unit: fraction
+    source: "Constructed-wetland review range 0.2-0.8 (source list to be attached)"
+    status: literature
+    dist: {min: 0.2, mode: 0.5, max: 0.8}
+
+  # --- 4.4 Costs and lives --------------------------------------------------
+  contingency:
+    value: 0.08
+    unit: fraction
+    source: "Budget line uses 8%; to be checked against DBM overrun rules"
+    status: assumed
+
+  budget_total:
+    value: 10000000
+    unit: PHP
+    source: "Competition kit: 12-month cash cap"
+    status: verified
+
+  # Capital lines: three quotes per line feed the min/mid/max aggregation.
+  capex_uv_reactor:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_lamps_first_set:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_pretreatment:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_shutoff_valve:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_telemetry_sensors:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_installation:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_civil_works:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_digester:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  capex_wetland:
+    value: null
+    unit: PHP
+    source: "Three supplier quotes required (not obtained)"
+    status: pending
+    quotes: []
+
+  # Annual operating lines.
+  opex_lamp_replacement:
+    value: null
+    unit: PHP/year
+    source: "Lamp replacement schedule and quote (not obtained)"
+    status: pending
+
+  opex_cleaning_labour:
+    value: null
+    unit: PHP/year
+    source: "Labour estimate and wage basis (not obtained)"
+    status: pending
+
+  opex_power:
+    value: null
+    unit: PHP/year
+    source: "kWh/year x tariff (not obtained)"
+    status: pending
+
+  opex_telemetry_subscription:
+    value: null
+    unit: PHP/year
+    source: "Telemetry subscription quote (not obtained)"
+    status: pending
+
+  opex_lab_tests:
+    value: null
+    unit: PHP/year
+    source: "Laboratory test schedule and price list (not obtained)"
+    status: pending
+
+  opex_monitoring_labour:
+    value: null
+    unit: PHP/year
+    source: "Monitoring labour estimate (not obtained)"
+    status: pending
+
+  opex_pretreatment:
+    value: null
+    unit: PHP/year
+    source: "Screening/settling operating cost (not obtained)"
+    status: pending
+
+  opex_permit_admin:
+    value: null
+    unit: PHP/year
+    source: "Permit-route administration and inspection cost (not obtained)"
+    status: pending
+
+  opex_digester:
+    value: null
+    unit: PHP/year
+    source: "Digester operating cost (not obtained)"
+    status: pending
+
+  opex_wetland:
+    value: null
+    unit: PHP/year
+    source: "Wetland operating cost (not obtained)"
+    status: pending
+
+  # Asset lives. Supplier confirmation required.
+  life_uv_reactor:
+    value: 10
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_lamps:
+    value: 1
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_pretreatment:
+    value: 10
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_shutoff_valve:
+    value: 10
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_telemetry:
+    value: 5
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_installation:
+    value: 10
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_civil_works:
+    value: 10
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_digester:
+    value: 10
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  life_wetland:
+    value: 10
+    unit: years
+    source: "Supplier confirmation required"
+    status: assumed
+
+  # --- 4.5 Economic parameters ---------------------------------------------
+  sdr:
+    value: 0.10
+    unit: fraction
+    source: "NEDA ICC social discount rate, 10% (updated from 15% in 2016); confirm still current"
+    status: quoted
+
+  horizon_years:
+    value: 1
+    unit: years
+    source: "12-month pilot operating period"
+    status: verified

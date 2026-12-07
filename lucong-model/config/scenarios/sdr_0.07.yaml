@@ -1,0 +1,6 @@
+# Discount-rate sensitivity: 7%.
+inputs:
+  sdr:
+    value: 0.07
+    status: quoted
+    source: "NEDA ICC sensitivity rate applied as a scenario override."

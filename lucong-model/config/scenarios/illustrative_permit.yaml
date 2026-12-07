@@ -1,0 +1,12 @@
+# Optimistic permit-route illustration.
+# Extends the illustrative scenario and raises the assumed compliance uplift.
+# This is not evidence for Decision D12; it is a what-if bound.
+
+extends: illustrative.yaml
+
+inputs:
+  compliance_uplift:
+    value: 0.40
+    status: assumed
+    source: "ILLUSTRATIVE PLACEHOLDER, optimistic permit-route what-if; not evidence."
+    dist: {min: 0.20, mode: 0.40, max: 0.60}

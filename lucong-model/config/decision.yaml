@@ -1,0 +1,16 @@
+# Pre-registered decision rule.
+#
+# This file must be locked BEFORE any Month 1 measurement is entered.
+# The model refuses to evaluate the rule while locked: false.
+# Decision D10 owns the definition of capture and the thresholds below.
+
+locked: false
+
+outlet_selection:
+  s_outlet_min: 0.30   # candidate outlet carries at least 30% of station fecal load
+  f_min: 0.85          # at least 85% of outlet flow is treated
+  R_min: 0.99          # at least 2 log removal in the treated water
+
+gates:
+  uvt_min: 0.60
+  tss_max: 20
