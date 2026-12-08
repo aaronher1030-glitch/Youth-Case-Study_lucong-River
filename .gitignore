@@ -1,0 +1,15 @@
+# Environments and caches
+.venv/
+.python/
+.pytest_cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Tool state, not project content
+.freebuff/
+.superpowers/
+.cloud-attachments/
+
+# Scratch
+_tmp_*
