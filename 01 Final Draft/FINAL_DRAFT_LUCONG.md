@@ -36,7 +36,7 @@ Enforcement alone has already failed in Concepcion, and on follow-through rather
 
 ### Question and contribution
 
-The study asks which controllable source carries most of the fecal load at Santiago Bridge, and which lever — outlet treatment, source treatment or enforcement alone — removes most of it per peso inside one kilometre, twelve months and ₱10,000,000. Under Stream 2, Commercial and Industrial Pollution, it contributes a measured source split, a ranking auditable line by line, and a permit condition a municipality can copy. The three run as one loop: UV at the largest drain, telemetry that closes a shut-off valve and alerts the barangay, and a renewal condition tied to monthly results (UP ALCHEMES, 2026).
+The study asks which controllable source carries most of the fecal load at Santiago Bridge, and which lever — outlet treatment, source treatment or enforcement alone — removes most per peso inside one kilometre, twelve months and ₱10,000,000. Under Stream 2, Commercial and Industrial Pollution, it contributes a measured source split, a ranking auditable line by line, and a permit condition a municipality can copy. The three run as one loop: UV at the largest drain, telemetry that closes a shut-off valve and alerts the barangay, and a renewal condition tied to monthly results (UP ALCHEMES, 2026).
 
 Comparing levers means modelling what each can change. After treatment the station reads C_end = C₀(1 − s·f·R), where s is the outlet's share of the station load, f the fraction of that flow captured and R the removal in treated water. An option's reduction is the smallest of four ceilings — reach, removal, compliance uplift and a water-quality gate — because a reactor cannot relieve a constraint downstream of its own pipe. Costs are annualised and divided by points removed (OECD, 2018; Boardman et al., 2018), with one denominator, one sensitivity test and a rule fixed before the data arrive. UV is dropped below 0.60 transmittance or above 20 mg/L of solids, because a reactor cannot disinfect water it cannot penetrate (NYSERDA, n.d.).
 
@@ -61,7 +61,7 @@ Roles are fixed in Table 5, and the ranking rule is locked in Month 4, before an
 
 ## Efficiency of the process
 
-Efficiency is the station reduction, Δ = s·f·R, in percentage points. At 16,000 MPN per 100 mL the outlet must remove 97.5 percent before the station reads 400, so the removal required rises with the measured concentration (Figure 2). The station reaches 200 only when s·c is at least 0.9875, where c is captured fraction times removal. Chlorination and wetlands are priced but not chosen, on chemical storage and by-products (US EPA, 2003) and multi-day retention (SCIFORUM, n.d.); both stay at 50 percent removal and two log units (Lin et al., 2022).
+Efficiency is the station reduction, Δ = s·f·R, in percentage points. At 16,000 MPN per 100 mL the outlet must remove 97.5 percent before the station reads 400, so the removal required rises with the measured concentration (Figure 2). The station reaches 200 only when s·c is at least 0.9875, where c is captured fraction times removal: one outlet must carry nearly the whole load. Chlorination and wetlands are priced but not chosen, on chemical storage and by-products (US EPA, 2003) and multi-day retention (SCIFORUM, n.d.); both stay at 50 percent removal and two log units (Lin et al., 2022).
 
 ![Figure 2](figures/fig3_source_share.png)
 
@@ -73,7 +73,7 @@ The pilot leaves one intervention running with a paired monthly record open to a
 
 ## Feasibility and economic analysis
 
-Cash shows what the ₱10,000,000 buys in year one (Table 4); annualised cost spreads each asset over its life at the 10 percent social discount rate (NEDA, 2016; Medalla, n.d.) so the options stand on one basis (Boardman et al., 2018). Neither figure is a welfare value; 42 of the 54 inputs are placeholders.
+Cash shows what the ₱10,000,000 buys in year one (Table 4); annualised cost (Boardman et al., 2018) spreads each asset over its life at the 10 percent social discount rate (NEDA, 2016; Medalla, n.d.), so the options stand on one basis. Neither figure is a welfare value; 42 of the 54 inputs are placeholders.
 
 Table 3. Options ranked by cost per percentage point, proxy run (seed 2026, 10,000 draws).
 | Option | Reduction (pp) | Binding constraint | Annualised cost (PHP/yr) | Cost per pp (PHP) |

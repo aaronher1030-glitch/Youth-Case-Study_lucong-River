@@ -15,7 +15,7 @@ Three folders, one job each: the entry, the work behind it, the model that suppo
 | File | What it is |
 |---|---|
 | `FINAL_DRAFT_LUCONG.md` | **The canon.** Submission cut of the final draft, under the kit's 2,200-word cap before References. Stream 2 UV outlet + permit condition, ranked by the bottleneck model. The itemized ₱10 million budget is Annex A, after the References, so it stays outside the cap. The verbatim Google Doc export is in `02 Building Phase/archive/FINAL_DRAFT_LUCONG_VERBATIM_2026-12-07.md`. |
-| `FINAL_DRAFT_LUCONG.docx` | Kit-format typeset of the rewritten canon: Times New Roman 12, Letter, 1-inch margins, 1.5 spacing, five tables, two figures, Annex A and the AI declaration. 2,188 words before References counted the way Word counts. |
+| `FINAL_DRAFT_LUCONG.docx` | Kit-format typeset of the rewritten canon: Times New Roman 12, Letter, 1-inch margins, 1.5 spacing, five tables, two figures, Annex A and the AI declaration. 2,194 words before References counted the way Word counts. |
 | `02 Building Phase/archive/FINAL_DRAFT_LUCONG_pre-rewrite_2026-12-08.md` | Previous cut, kept as the information letter the rewrite was built from. |
 
 | `POSTER_CONTENT_BOARD.md` | Poster spec: hero numbers, chips, four chart specs, six paste-ready bands, layout rules, export checklist. Every number traces to the final draft. |
