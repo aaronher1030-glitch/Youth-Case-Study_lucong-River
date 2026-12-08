@@ -8,7 +8,7 @@ Team name and number: [to be confirmed] · Participants: Hernandez, Jacob, Cruz 
 
 ## Abstract
 
-One reading at Santiago Bridge, 16,000 MPN/100 mL of fecal coliform and eighty times the Class C limit, shows that the Lucong is loaded but not where the load enters. We compare three levers inside one kilometre, twelve months and ₱10,000,000 — UV at the outlet, treatment at the source, a permit condition the municipality enforces — cap each at the constraint it addresses — an option cannot remove more than the share of load it treats — and rank them by annualised cost per percentage point. On proxy inputs a source-side digester gives the cheapest large reduction, 54.5 points at ₱5,774 a point; a permit condition is cheaper still, 13.8 points at ₱4,364, but assumes a compliance rate no study supports; outlet UV costs ₱32,649 a point. Over 10,000 seeded draws the permit route is cheapest in 81.8 percent and the digester in 18.2; UV never is. No option reaches 200, so the pilot claims a measured reduction and an auditable rule, not compliance.
+One reading at Santiago Bridge: 16,000 MPN/100 mL of fecal coliform, eighty times the Class C limit. The load is present; its source is not. Three levers are compared inside one kilometre, twelve months and ₱10,000,000: UV disinfection at the outlet, treatment at the source, and a permit condition enforced by the municipality. Each is capped at the constraint it addresses, and ranked by annualised cost per percentage point. On proxy inputs a source-side digester gives 54.5 points at ₱5,774 per point; a permit condition gives 13.8 points at ₱4,364, assuming a compliance rate no study supports; outlet UV costs ₱32,649 per point. Over 10,000 seeded draws the permit route is cheapest in 81.8 percent and the digester in 18.2; UV never is. No option reaches 200.
 
 Keywords: fecal coliform; source apportionment; bottleneck analysis; UV disinfection; cost-effectiveness; permit condition; Lucong River
 
@@ -16,15 +16,15 @@ Keywords: fecal coliform; source apportionment; bottleneck analysis; UV disinfec
 
 ### One failing parameter, no named source
 
-The Lucong drains Concepcion's rice and sugarcane fields before it joins the Chico (Municipal Government of Concepcion, 2024); the reach we monitor runs one kilometre from EMB Station 2 at Santiago Bridge (15.3300° N, 120.6284° E) to the 1-km mark (Figure 1). Barangays Santiago and Alfonso hold 15,220 residents with no sewer network, so every household depends on a septic tank (PhilAtlas, 2026).
+The Lucong drains Concepcion's rice and sugarcane fields before joining the Chico (Municipal Government of Concepcion, 2024). The monitored reach runs one kilometre from EMB Station 2 at Santiago Bridge (15.3300° N, 120.6284° E) to the 1-km mark (Figure 1). Barangays Santiago and Alfonso hold 15,220 residents with no sewer network; every household depends on a septic tank (PhilAtlas, 2026).
 
 ![Figure 1](figures/fig1_lucong_site_map.png)
 
 **Figure 1.** Monitored reach and candidate sources. OpenStreetMap contributors (ODbL). Measured 18 November 2026.
 
-Fecal coliform is the only failing parameter at Station 2: 16,000 MPN per 100 mL against a Class C limit of 200 (DENR, 2016; EMB Region III, 2024), while BOD at 5 mg/L, dissolved oxygen at 6.7 mg/L, pH at 7.83 and 30.4 °C comply, and the nearby Cutcut, at BOD 8, shows the industrial signature this bridge lacks, so the load is fecal.
+Fecal coliform is the only failing parameter at Station 2: 16,000 MPN per 100 mL against a Class C limit of 200 (DENR, 2016; EMB Region III, 2024). BOD at 5 mg/L, dissolved oxygen at 6.7 mg/L, pH at 7.83 and 30.4 °C comply. The nearby Cutcut, at BOD 8, carries the industrial signature this bridge lacks, so the load is fecal.
 
-Who produced the load is the question the study is built around; two pathways are plausible. Bamban's land-use plan records 14 piggeries and six poultry establishments, four in Anupul, nearest the head of the channel draining toward the Lucong (Municipality of Bamban, 2026); OpenStreetMap traces that channel as way 265729651, but nobody has walked it, so the route is mapped rather than measured. Philippine precedent supports both pathways without settling which dominates a given reach: piggery waste made Tarlac's Benig River biologically dead (Catelo et al., 2001), swine waste still reaches waterways largely untreated (Catelo et al., 2008), and sewage alone can dominate a Philippine load (Dela Peña et al., 2021). Month 1 tests both (Table 1).
+Two pathways are plausible. Bamban's land-use plan records 14 piggeries and six poultry establishments, four in Anupul, nearest the head of the channel draining toward the Lucong (Municipality of Bamban, 2026). OpenStreetMap traces that channel as way 265729651, but it has not been walked, so the route is mapped rather than measured. Philippine precedent supports both pathways without settling which dominates a given reach: piggery waste made Tarlac's Benig River biologically dead (Catelo et al., 2001); swine waste still reaches waterways largely untreated (Catelo et al., 2008); sewage alone can dominate a Philippine load (Dela Peña et al., 2021). Month 1 tests both (Table 1).
 
 Table 1. Candidate sources by Month-1 test.
 | Candidate | Month-1 test |
@@ -32,17 +32,17 @@ Table 1. Candidate sources by Month-1 test.
 | Septic waste (Santiago, Alfonso) | Human marker; ammonia and surfactant checks |
 | Farm runoff (paddies) | Paired samples; flow and land-use census |
 
-Enforcement alone has already failed in Concepcion, and on follow-through rather than authority. Republic Act 9275 gives EMB the permit and its conditions (RA 9275, 2004, sec. 14), and Republic Act 7160 gives the sangguniang bayan the ordinance power behind them (RA 7160, 1991, sec. 447). In 2017 Concepcion ordered a 10,000-head hog farm near the town centre closed; the provincial board voided the order and the farm kept operating (Tarlac Weekender, 2017). An order that names no destination for the manure leaves the waste in the drain, so the permit route is a priced scenario, not a remedy.
+Enforcement alone has failed in Concepcion on follow-through rather than on authority. Republic Act 9275 gives EMB the permit and its conditions (RA 9275, 2004, sec. 14); Republic Act 7160 gives the sangguniang bayan the ordinance power behind them (RA 7160, 1991, sec. 447). In 2017 Concepcion ordered a 10,000-head hog farm near the town centre closed; the provincial board voided the order and the farm kept operating (Tarlac Weekender, 2017). An order that names no destination for the manure leaves the waste in the drain, so the permit route is a priced scenario, not a remedy.
 
 ### Question and contribution
 
-The study asks which controllable source carries most of the fecal load at Santiago Bridge, and which lever — outlet treatment, source treatment or enforcement alone — removes most per peso inside one kilometre, twelve months and ₱10,000,000. Under Stream 2, Commercial and Industrial Pollution, it contributes a measured source split, a ranking auditable line by line, and a permit condition a municipality can copy. The three run as one loop: UV at the largest drain, telemetry that closes a shut-off valve and alerts the barangay, and a renewal condition tied to monthly results (UP ALCHEMES, 2026).
+Which controllable source carries most of the fecal load at Santiago Bridge, and which lever, outlet treatment, source treatment or enforcement alone, removes most per peso inside one kilometre, twelve months and ₱10,000,000? Under Stream 2, Commercial and Industrial Pollution, the study contributes a measured source split, a line-by-line auditable ranking, and a permit condition a municipality can copy. The three run as one loop: UV at the largest drain, telemetry that closes a shut-off valve and alerts the barangay, and a renewal condition tied to monthly results.
 
-Comparing levers means modelling what each can change. After treatment the station reads C_end = C₀(1 − s·f·R), where s is the outlet's share of the station load, f the fraction of that flow captured and R the removal in treated water. An option's reduction is the smallest of four ceilings — reach, removal, compliance uplift and a water-quality gate — because a reactor cannot relieve a constraint downstream of its own pipe. Costs are annualised and divided by points removed (OECD, 2018; Boardman et al., 2018), with one denominator, one sensitivity test and a rule fixed before the data arrive. UV is dropped below 0.60 transmittance or above 20 mg/L of solids, because a reactor cannot disinfect water it cannot penetrate (NYSERDA, n.d.).
+Comparing levers means modelling what each can change. After treatment the station reads C_end = C₀(1 − s·f·R), where s is the outlet's share of the station load, f the fraction of that flow captured and R the removal in treated water. An option's reduction is the smallest of four ceilings: reach, removal, compliance uplift and a water-quality gate. Costs are annualised and divided by points removed (OECD, 2018; Boardman et al., 2018), with one denominator, one sensitivity test and a rule fixed before the data arrive. UV is dropped below 0.60 transmittance or above 20 mg/L of solids.
 
 ## Suggested process or product to make use of in the approach
 
-The outlet package is a stainless UV reactor sized from measured flow and required dose, with pretreatment, an actuated valve, a one-day holding basin and telemetry. The 30 m³/h, 600 W unit in the budget is a published reference specification, the MPL 030 EL (Vagner, n.d.), not a design: this site needs tens to low hundreds of mJ/cm² (Madge & Jensen, 2023; NYSERDA, n.d.), and only Month-1 flow and transmittance can size it. The valve closes on a fecal-indicator, UV-intensity or flow alarm; closed flow goes to the basin and the barangay is alerted. The source package is the priced alternative: a covered manure channel, a herd-sized digester, a biogas burner and an effluent tank, every line a placeholder until quotes arrive, because farm-scale digesters cut pathogens by one to three log and can still leave effluent above the limit.
+The outlet package is a stainless UV reactor sized from measured flow and required dose, with pretreatment, an actuated valve, a one-day holding basin and telemetry. The 30 m³/h, 600 W unit in the budget is a published reference specification, the MPL 030 EL (Vagner, n.d.), not a design: the site needs tens to low hundreds of mJ/cm² (Madge & Jensen, 2023; NYSERDA, n.d.), and only Month-1 flow and transmittance can size it. The valve closes on a fecal-indicator, UV-intensity or flow alarm; closed flow goes to the basin and the barangay is alerted. The source package is the priced alternative: a covered manure channel, a herd-sized digester, a biogas burner and an effluent tank, every line a placeholder until quotes arrive, and farm-scale digesters can still leave effluent above the limit.
 
 ## Steps for production and theoretical implementation
 
@@ -69,7 +69,7 @@ Efficiency is the station reduction, Δ = s·f·R, in percentage points. At 16,0
 
 ## Discussion of the expected end output and its functions
 
-The pilot leaves one intervention running with a paired monthly record open to audit: UV at the outlet, if the outlet is the constraint. It produces what a municipality can use — source-share estimate, ranked cost per point, monthly compliance record, permit condition as a clause — and one record new in kind: diagnose, choose on data, keep one auditable file. The hardware is ordinary; the order of operations is the contribution. The pilot does not reach compliance and measures no health benefit, so it targets a treated outlet at or below 400 MPN per 100 mL, solids at or below 20 mg/L in 11 of 12 months, transmittance at 0.60 and uptime at 95 percent.
+One intervention runs, with a paired monthly record open to audit: UV at the outlet, if the outlet is the constraint. It produces what a municipality can use: source-share estimate, ranked cost per point, monthly compliance record, permit condition as a clause, and one record new in kind: diagnose, choose on data, keep one auditable file. The pilot does not reach compliance and measures no health benefit, so it targets a treated outlet at or below 400 MPN per 100 mL, solids at or below 20 mg/L in 11 of 12 months, transmittance at 0.60 and uptime at 95 percent.
 
 ## Feasibility and economic analysis
 
@@ -110,9 +110,9 @@ Table 5. Roles, responsibilities and reporting lines.
 
 Removal comes before dilution: load is taken out of the drain, a digester keeps manure out of it, and settled solids and spent lamps go to a licensed handler under RA 9003 (2001). No health benefit is claimed; the risks sit with workers, who face electrical and confined-space hazards, and with spent lamps, which contain mercury. The community risk is institutional: the cheapest option needs municipal enforcement, and because the Lucong is not a Water Quality Management Area, the pilot works through the LGU and EMB (RA 9275, 2004, sec. 5).
 
-Three findings would change the answer: an outlet share above 0.60 favours UV, a piggery share below 0.30 weakens the digester, and compliance above 50 percent favours enforcement.
+The conclusion changes under three conditions: an outlet share above 0.60 favours UV, a piggery share below 0.30 weakens the digester, and compliance above 50 percent favours enforcement.
 
-A measured plan beats a perfect one, so the numbers are checked monthly and the lever changes when they say so.
+Numbers are checked monthly; the lever changes when they say so.
 
 ---
 
@@ -126,7 +126,7 @@ Department of Environment and Natural Resources. (2016). DAO 2016-08: Water qual
 Environmental Management Bureau Region III. (2024). Regional state of the brown environment report 2022. https://r3.emb.gov.ph/wp-content/uploads/2024/01/RSOBER-2022.pdf
 European Commission. (2003). Guidance document no. 1: Economics and the environment, the implementation challenge of the Water Framework Directive. https://www.chj.es/Descargas/ProyectosOPH/Consulta%20publica/PHC-2021-2027/PHJ/ReferenBibliograficas/CE,2003_GuidanceDocument_n1_EconomicsEnvironment.pdf
 Lin, M., Wang, A., Ren, L., Qiao, W., Wandera, S. M., & Dong, R. (2022). Challenges of pathogen inactivation in animal manure through anaerobic digestion: A short review. Bioengineered, 13(1), 1149–1161. https://doi.org/10.1080/21655979.2021.2017717
-Lucong River Bottleneck Model. (2026). The Lucong River Bottleneck Model: A four-line cost-effectiveness framework for UV disinfection and source control at the 1.0 km Santiago Bridge reach. December 2026 report, proxy run, seed 2026, config hash 55e06d197fc4. Internal report, UP ALCHEMES entry.
+Lucong River Bottleneck Model. (2026). The Lucong River Bottleneck Model: A four-line cost-effectiveness framework for UV disinfection and source control at the 1.0 km Santiago Bridge reach. December 2026 report, proxy run, seed 2026, config hash 55e06d197fc4. Internal report.
 Madge, B. A., & Jensen, J. N. (2023). UV disinfection systems for wastewater treatment: Emphasis on reactivation of microorganisms. Sustainability, 15(14), 11262. https://www.mdpi.com/2071-1050/15/14/11262
 Malajacan, G. T., Nacario, M. A. G., Obusan, M. C. M., & Rivera, W. L. (2023). Host-associated Bacteroides 16S rDNA-based markers for source tracking of fecal pollution in Laguna Lake, Philippines. Microorganisms, 11(5), 1142. https://doi.org/10.3390/microorganisms11051142
 Medalla, E. M. (n.d.). Using the social rate of discount in evaluating public investments in the Philippines. Philippine Institute for Development Studies. https://www.semanticscholar.org/paper/Using-the-social-rate-of-discount-in-evaluating-in-Medalla/54f432d9fc9407842eaf27a26acbcc0404221137
@@ -142,7 +142,6 @@ Republic Act No. 9003. (2001). Ecological Solid Waste Management Act of 2001. Co
 Republic Act No. 9275. (2004). Philippine Clean Water Act of 2004. Congress of the Philippines. https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/2/11437
 SCIFORUM. (n.d.). Quantifying the log reduction of pathogenic microorganisms by constructed wetlands: A review. https://sciforum.net/paper/6433
 Tarlac Weekender. (2017, September 3). Prov'l vs town dads brewing in Tarlac over 'nuisance' piggery farm. https://www.tarlacweekender.com/provl-vs-town-dads-brewing-in-tarlac-over-nuisance-piggery-farm/
-UP ALCHEMES. (2026). Research Fair 2027 Youth Science Convention: CSC Phase I rubrics and submission guidelines.
 US Environmental Protection Agency. (2003). Wastewater technology fact sheet: Disinfection for small systems (EPA 832-F-03-024). https://www.epa.gov/sites/default/files/2015-06/documents/disinfection_small.pdf
 US Environmental Protection Agency. (2006). Ultraviolet disinfection guidance manual for the final LT2ESWTR (EPA 815-R-06-007). Office of Water.
 Vagner. (n.d.). MPL 030 EL medium pressure UV sterilizer, 600 W: Product specification. https://www.vagnerpool.com/en/mpl-030-el-medium-pressure-uv-sterilizer-600-w-dn100
