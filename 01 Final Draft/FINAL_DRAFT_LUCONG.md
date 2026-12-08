@@ -8,7 +8,7 @@ Team name and number: [to be confirmed] · Participants: Hernandez, Jacob, Cruz 
 
 ## Abstract
 
-One reading at Santiago Bridge: 16,000 MPN/100 mL of fecal coliform, eighty times the Class C limit. The load is present; its source is not. Three levers are compared inside one kilometre, twelve months and ₱10,000,000: UV disinfection at the outlet, treatment at the source, and a permit condition enforced by the municipality. Each is capped at the constraint it addresses, and ranked by annualised cost per percentage point. On proxy inputs a source-side digester gives 54.5 points at ₱5,774 per point; a permit condition gives 13.8 points at ₱4,364, assuming a compliance rate no study supports; outlet UV costs ₱32,649 per point. Over 10,000 seeded draws the permit route is cheapest in 81.8 percent and the digester in 18.2; UV never is. No option reaches 200.
+One reading at Santiago Bridge: 16,000 MPN/100 mL of fecal coliform, eighty times the Class C limit. The load is present; its source is not. Three levers are compared inside one kilometre, twelve months and ₱10,000,000: UV disinfection at the outlet, treatment at the source, and a permit condition enforced by the municipality. Each is capped at the constraint it addresses, and ranked by annualised cost per percentage point. On proxy inputs a source-side digester gives 54.5 points at ₱5,774 per point; a permit condition gives 13.8 points at ₱4,364, assuming a compliance rate no study supports; outlet UV costs ₱32,649 per point. Over 10,000 seeded draws the permit route is cheapest in 81.8 percent and the digester in 18.2; UV never is. No option reaches 200, so compliance is not claimed.
 
 Keywords: fecal coliform; source apportionment; bottleneck analysis; UV disinfection; cost-effectiveness; permit condition; Lucong River
 
@@ -69,7 +69,7 @@ Efficiency is the station reduction, Δ = s·f·R, in percentage points. At 16,0
 
 ## Discussion of the expected end output and its functions
 
-One intervention runs, with a paired monthly record open to audit: UV at the outlet, if the outlet is the constraint. It produces what a municipality can use: source-share estimate, ranked cost per point, monthly compliance record, permit condition as a clause, and one record new in kind: diagnose, choose on data, keep one auditable file. The pilot does not reach compliance and measures no health benefit, so it targets a treated outlet at or below 400 MPN per 100 mL, solids at or below 20 mg/L in 11 of 12 months, transmittance at 0.60 and uptime at 95 percent.
+One intervention runs, with a paired monthly record open to audit: UV at the outlet, if the outlet is the constraint. It produces what a municipality can use: a source-share estimate, a ranked cost per point, a monthly compliance record, and a permit condition written as a clause. One record is new in kind: diagnose, choose on data, keep one auditable file. The pilot does not reach compliance and measures no health benefit, so it targets a treated outlet at or below 400 MPN per 100 mL, solids at or below 20 mg/L in 11 of 12 months, transmittance at 0.60 and uptime at 95 percent.
 
 ## Feasibility and economic analysis
 
