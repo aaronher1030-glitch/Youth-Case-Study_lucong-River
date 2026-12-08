@@ -8,7 +8,7 @@ Team name and number: [to be confirmed] · Participants: Hernandez, Jacob, Cruz 
 
 ## Abstract
 
-One reading at Santiago Bridge, 16,000 MPN/100 mL of fecal coliform and eighty times the Class C limit, shows that the Lucong is loaded but not where the load enters. We compare three levers inside one kilometre, twelve months and ₱10,000,000 — UV at the outlet, treatment at the source, a permit condition the municipality enforces — cap each at the constraint it addresses, since no option removes more load than the share it treats, and rank them by annualised cost per percentage point. On proxy inputs a source-side digester gives the cheapest large reduction, 54.5 points at ₱5,774 a point; a permit condition is cheaper still, 13.8 points at ₱4,364, but assumes a compliance rate no study supports; outlet UV costs ₱32,649 a point. Over 10,000 seeded draws the permit route is cheapest in 81.8 percent and the digester in 18.2; UV never is. No option reaches 200, so the pilot claims a measured reduction and an auditable rule, not compliance.
+One reading at Santiago Bridge, 16,000 MPN/100 mL of fecal coliform and eighty times the Class C limit, shows that the Lucong is loaded but not where the load enters. We compare three levers inside one kilometre, twelve months and ₱10,000,000 — UV at the outlet, treatment at the source, a permit condition the municipality enforces — cap each at the constraint it addresses — an option cannot remove more than the share of load it treats — and rank them by annualised cost per percentage point. On proxy inputs a source-side digester gives the cheapest large reduction, 54.5 points at ₱5,774 a point; a permit condition is cheaper still, 13.8 points at ₱4,364, but assumes a compliance rate no study supports; outlet UV costs ₱32,649 a point. Over 10,000 seeded draws the permit route is cheapest in 81.8 percent and the digester in 18.2; UV never is. No option reaches 200, so the pilot claims a measured reduction and an auditable rule, not compliance.
 
 Keywords: fecal coliform; source apportionment; bottleneck analysis; UV disinfection; cost-effectiveness; permit condition; Lucong River
 
@@ -22,9 +22,9 @@ The Lucong drains Concepcion's rice and sugarcane fields before it joins the Chi
 
 **Figure 1.** Monitored reach and candidate sources. OpenStreetMap contributors (ODbL). Measured 18 November 2026.
 
-Station 2 fails on fecal coliform and nothing else. Fecal coliform reads 16,000 MPN per 100 mL against a Class C limit of 200 (DENR, 2016; EMB Region III, 2024), while BOD at 5 mg/L, dissolved oxygen at 6.7 mg/L, pH at 7.83 and 30.4 °C comply, and the nearby Cutcut, at BOD 8, shows the industrial signature this bridge lacks, so the load is fecal.
+Fecal coliform is the only failing parameter at Station 2: 16,000 MPN per 100 mL against a Class C limit of 200 (DENR, 2016; EMB Region III, 2024), while BOD at 5 mg/L, dissolved oxygen at 6.7 mg/L, pH at 7.83 and 30.4 °C comply, and the nearby Cutcut, at BOD 8, shows the industrial signature this bridge lacks, so the load is fecal.
 
-Who produced the load is the question the study is built around, and two pathways are plausible. Bamban's land-use plan records 14 piggeries and six poultry establishments, four in Anupul, nearest the head of the channel draining toward the Lucong (Municipality of Bamban, 2026); OpenStreetMap traces that channel as way 265729651, but nobody has walked it, so the route is mapped rather than measured. Philippine precedent supports both pathways without settling which dominates a given reach: piggery waste made Tarlac's Benig River biologically dead (Catelo et al., 2001), swine waste still reaches waterways largely untreated (Catelo et al., 2008), and sewage alone can dominate a Philippine load (Dela Peña et al., 2021). Month 1 tests both (Table 1).
+Who produced the load is the question the study is built around; two pathways are plausible. Bamban's land-use plan records 14 piggeries and six poultry establishments, four in Anupul, nearest the head of the channel draining toward the Lucong (Municipality of Bamban, 2026); OpenStreetMap traces that channel as way 265729651, but nobody has walked it, so the route is mapped rather than measured. Philippine precedent supports both pathways without settling which dominates a given reach: piggery waste made Tarlac's Benig River biologically dead (Catelo et al., 2001), swine waste still reaches waterways largely untreated (Catelo et al., 2008), and sewage alone can dominate a Philippine load (Dela Peña et al., 2021). Month 1 tests both (Table 1).
 
 Table 1. Candidate sources by Month-1 test.
 | Candidate | Month-1 test |
@@ -32,7 +32,7 @@ Table 1. Candidate sources by Month-1 test.
 | Septic waste (Santiago, Alfonso) | Human marker; ammonia and surfactant checks |
 | Farm runoff (paddies) | Paired samples; flow and land-use census |
 
-Enforcement alone has already failed in Concepcion. Republic Act 9275 gives EMB the permit and its conditions (RA 9275, 2004, sec. 14), and Republic Act 7160 gives the sangguniang bayan the ordinance power behind them (RA 7160, 1991, sec. 447). In 2017 Concepcion ordered a 10,000-head hog farm near the town centre closed; the provincial board voided the order and the farm kept operating (Tarlac Weekender, 2017). An order that names no destination for the manure leaves the waste in the drain, so the permit route is a priced scenario, not a remedy.
+Enforcement alone has already failed in Concepcion, and on follow-through rather than authority. Republic Act 9275 gives EMB the permit and its conditions (RA 9275, 2004, sec. 14), and Republic Act 7160 gives the sangguniang bayan the ordinance power behind them (RA 7160, 1991, sec. 447). In 2017 Concepcion ordered a 10,000-head hog farm near the town centre closed; the provincial board voided the order and the farm kept operating (Tarlac Weekender, 2017). An order that names no destination for the manure leaves the waste in the drain, so the permit route is a priced scenario, not a remedy.
 
 ### Question and contribution
 
@@ -42,11 +42,11 @@ Comparing levers means modelling what each can change. After treatment the stati
 
 ## Suggested process or product to make use of in the approach
 
-The outlet package is a stainless UV reactor sized from measured flow and required dose, with pretreatment, an actuated valve, a one-day holding basin and telemetry. The 30 m³/h, 600 W unit in the budget is a published reference specification, the MPL 030 EL (Vagner, n.d.), not a design: this site needs tens to low hundreds of mJ/cm² (Madge & Jensen, 2023; NYSERDA, n.d.), and only Month-1 flow and transmittance can size it. The valve closes on a fecal-indicator, UV-intensity or flow alarm; closed flow goes to the basin and alerts the barangay. The source package is the priced alternative: a covered manure channel, a herd-sized digester, a biogas burner and an effluent tank, every line a placeholder until quotes arrive, because farm-scale digesters cut pathogens by one to three log and can still leave effluent above the limit.
+The outlet package is a stainless UV reactor sized from measured flow and required dose, with pretreatment, an actuated valve, a one-day holding basin and telemetry. The 30 m³/h, 600 W unit in the budget is a published reference specification, the MPL 030 EL (Vagner, n.d.), not a design: this site needs tens to low hundreds of mJ/cm² (Madge & Jensen, 2023; NYSERDA, n.d.), and only Month-1 flow and transmittance can size it. The valve closes on a fecal-indicator, UV-intensity or flow alarm; closed flow goes to the basin and the barangay is alerted. The source package is the priced alternative: a covered manure channel, a herd-sized digester, a biogas burner and an effluent tank, every line a placeholder until quotes arrive, because farm-scale digesters cut pathogens by one to three log and can still leave effluent above the limit.
 
 ## Steps for production and theoretical implementation
 
-The plan runs twelve months and buys nothing until the first two months show where the waste comes from: a bridge reading of 16,000 says how much load passes, not who produced it, and the choice guards ₱3.3 million, so diagnosis is a gate (Table 2).
+The plan runs twelve months and buys nothing until the first two months show where the waste comes from: a bridge reading of 16,000 says how much load passes, not who produced it; homes and piggeries need different levers, and the choice guards ₱3.3 million, so diagnosis is a gate (Table 2).
 
 Table 2. Plan of action.
 | Step | Months | What we do | Why this order | What we get |
@@ -110,7 +110,7 @@ Table 5. Roles, responsibilities and reporting lines.
 
 Removal comes before dilution: load is taken out of the drain, a digester keeps manure out of it, and settled solids and spent lamps go to a licensed handler under RA 9003 (2001). No health benefit is claimed; the risks sit with workers, who face electrical and confined-space hazards, and with spent lamps, which contain mercury. The community risk is institutional: the cheapest option needs municipal enforcement, and because the Lucong is not a Water Quality Management Area, the pilot works through the LGU and EMB (RA 9275, 2004, sec. 5).
 
-Three findings would change the answer. An outlet share above 0.60 favours UV, a piggery share below 0.30 weakens the digester, and a compliance rate above 50 percent favours enforcement.
+Three findings would change the answer: an outlet share above 0.60 favours UV, a piggery share below 0.30 weakens the digester, and compliance above 50 percent favours enforcement.
 
 A measured plan beats a perfect one, so the numbers are checked monthly and the lever changes when they say so.
 
