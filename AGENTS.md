@@ -64,5 +64,16 @@ cd "03 Economic Model" && ../.venv/Scripts/python.exe -m pytest tests -q
 
 ## Open, team-only facts
 
-Partner laboratory name and accreditation, the LGU memorandum for shut-off operation,
-team number and signatures, and registration. Leave the blanks blank; do not invent them.
+Still open (do not invent; leave the blanks as they are):
+
+- Partner laboratory name and accreditation (none engaged yet; nearest accredited
+  laboratory to Tarlac to be engaged).
+- LGU memorandum for shut-off operation (still a proposal, not executed).
+- Team number (not assigned by the secretariat; registration not confirmed).
+
+Filled on 8 December 2026 (do not alter without the team):
+
+- Team name: Aquinians.
+- Participants: Aaron Hernandez, Ellaine Jacob, Jolex Alexier Cruz.
+- Adviser: Eldrin L. Patio.
+- Declaration date: December 8, 2026.

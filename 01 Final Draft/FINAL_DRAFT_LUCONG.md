@@ -4,7 +4,7 @@ Every Point Counts: Cost per Percentage Point of Outlet UV, Swine-Waste Digestio
 A one-kilometre case study at Santiago Bridge, Concepcion, Tarlac
 
 Benigno S. Aquino National High School, San Nicolas Poblacion, Concepcion, Tarlac
-Team name and number: [to be confirmed] · Participants: Hernandez, Jacob, Cruz · December 2026 · UP ALCHEMES Research Fair 2027, CSC Phase I
+Team name: Aquinians · Team number: not assigned · Participants: Hernandez, Jacob, Cruz · December 2026 · UP ALCHEMES Research Fair 2027, CSC Phase I
 
 ## Abstract
 
@@ -208,9 +208,9 @@ AI tool
 	Sources were checked by the team before citation; sources that could not be verified were removed or marked
 	
 
-Team members (name and signature): ________________________________
-Adviser (name and signature): ________________________________
-Date: ____________________
+Team members (name and signature): Aaron Hernandez, Ellaine Jacob, Jolex Alexier Cruz
+Adviser (name and signature): Eldrin L. Patio
+Date: December 8, 2026
 
 ## Annex B. Review response (team use; remove before submission)
 
